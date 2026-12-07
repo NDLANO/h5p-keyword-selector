@@ -73,7 +73,8 @@ export default class Main {
       this.buttonDone.classList.add('h5p-joubelui-button');
       this.buttonDone.classList.add('h5p-keyword-selector-done-button');
       this.buttonDone.classList.toggle(
-        'display-none', this.params.previousState?.disabled === true
+        'display-none',
+        this.params.previousState?.disabled === true
       );
       this.buttonDone.innerText = this.params.l10n.done;
       this.buttonDone.addEventListener('click', () => {

@@ -75,7 +75,8 @@ export default class KeywordItem {
       !this.isSelectedState;
 
     this.dom.setAttribute(
-      'aria-checked', this.isSelectedState ? 'true' : 'false'
+      'aria-checked',
+      this.isSelectedState ? 'true' : 'false'
     );
   }
 

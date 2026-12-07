@@ -16,7 +16,8 @@ export default class KeywordSelector extends H5P.EventDispatcher {
     super();
 
     Util.addMixins(
-      KeywordSelector, [XAPI, QuestionTypeContract]
+      KeywordSelector,
+      [XAPI, QuestionTypeContract]
     );
 
     // Sanitize parameters
